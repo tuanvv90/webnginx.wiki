@@ -2,4 +2,4 @@
 ![](http://www.aosabook.org/images/nginx/architecture.png)
 
 ## Reference
-[http://www.aosabook.org/en/nginx.html](nginx)
+[nginx](http://www.aosabook.org/en/nginx.html)
