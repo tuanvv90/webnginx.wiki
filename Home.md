@@ -5,4 +5,5 @@ Please refer to a list of wiki docs below :
 [Project information](https://github.com/tuanvv90/webnginx/wiki/Project-Information) <br/>
 [Environment Setup](https://github.com/tuanvv90/webnginx/wiki/Environment-Setup) <br/>
 [nginx architecture](https://github.com/tuanvv90/webnginx/wiki/nginx-architecture) <br/>
-[Web App Architecture](https://github.com/tuanvv90/webnginx/wiki/Web-App-Architecture)
+[Web App Architecture](https://github.com/tuanvv90/webnginx/wiki/Web-App-Architecture) <br/>
+[How to compile nginx from source code](https://github.com/tuanvv90/webnginx/wiki/How-to-compile-nginx-from-source-code)
