@@ -47,7 +47,9 @@
 ### After the installation is finished, run NGINX Open Source:
 `$ sudo service nginx start`
 ### Verify that NGINX service is running by accessing to
-`http://localhost`
+`http://localhost` <br/>
+Or using command <br/>
+`service nginx status`
 # Reference
 [Compile nginx from source](https://www.nginx.com/resources/admin-guide/installing-nginx-open-source/) <br/>
  [install from source](https://www.vultr.com/docs/how-to-compile-nginx-from-source-on-ubuntu-16-04)
