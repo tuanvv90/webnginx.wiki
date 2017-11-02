@@ -48,7 +48,6 @@
 `$ sudo service nginx start`
 ### Verify that NGINX service is running by accessing to
 `http://localhost` <br/>
-Or using command <br/>
 `service nginx status`
 # Reference
 [Compile nginx from source](https://www.nginx.com/resources/admin-guide/installing-nginx-open-source/) <br/>
